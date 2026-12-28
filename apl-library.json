@@ -1,0 +1,20 @@
+{
+  "name": "bpcode",
+  "package": "bpcode",
+  "version": "1.0.0",
+  "title": "مكتبة bpcode للغة APL",
+  "description": "مكتبة bpcode للغة APL. كلمات عربية للغة APL تلف حزمة bpcode.",
+  "entry": "bpcode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bpcode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bpcode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bpcode"
+}
