@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة bpcode للغة APL
 
 مكتبة bpcode للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bpcode`.
